@@ -13,4 +13,4 @@ My DevOps course exercises and practice projects.
 
 ## Author
 
-Alireza Asadi
+Alireza Asaad
